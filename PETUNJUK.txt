@@ -1,0 +1,15 @@
+CARA MENDAPATKAN APK (pilih salah satu)
+
+A) Android Studio (di komputer)
+1. Pasang Android Studio (developer.android.com/studio).
+2. File > Open > pilih folder SalinFolder (hasil ekstrak zip ini).
+3. Tunggu "Gradle sync" selesai (pertama kali lama, butuh internet).
+4. Menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Klik "locate" - file app-debug.apk ada di app/build/outputs/apk/debug/.
+6. Kirim ke HP, buka, izinkan "install dari sumber tidak dikenal".
+
+B) GitHub (tanpa memasang apa pun)
+1. Buat akun github.com, buat repository baru (private).
+2. Upload semua isi folder ini (termasuk folder .github).
+3. Tab Actions > Build APK > Run workflow.
+4. Setelah hijau, buka run-nya, unduh artifact "SalinFolder-apk".
